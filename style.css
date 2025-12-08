@@ -1,24 +1,74 @@
 #inputContainer {
     display: flex;
     flex-direction: column;
-    width: 400px;
+    width: 700px;
     height: 300px;
     overflow-y: auto;
     background-color: rgb(227, 167, 238);
     border: 5px plum solid;
+    border-radius: 3px;
+    align-items: center;
 }
+
+h2 {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+#inputRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
 
 #addButton {
     width: 100px;
+    height: 40px;
     padding: 5px;
-    margin: 10px;
+    margin-top: 10px;
     border-radius: 5px;
-    color:blueviolet;
+    color: blueviolet;
     border: 3px rgb(114, 39, 143) solid;
 }
 
+
 input {
     height: 40px;
-    border-radius: 3px;
+    width: 400px;
+    border-radius: 5px;
     margin-top: 10px;
+    padding: 5px;
+    border: 3px rgb(114, 39, 143) solid;
+}
+
+#container li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    background-color: #f9e1f7;
+    border-radius: 4px;
+    border: 1px solid plum;
+}
+
+/* delete button style */
+#container li button {
+    display: flex;
+    justify-items: space-between;
+    background-color: rgb(190, 16, 172);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin: 5px;
+}
+
+#container li button:hover {
+    background-color: rgb(124, 20, 155);
 }
