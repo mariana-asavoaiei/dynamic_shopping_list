@@ -16,3 +16,11 @@ function addShoppingItem() {
     inputField.value = "";
     inputField.focus();
 }
+
+// Attach event listeners to the Add item button and on pressing enter
+addItem.addEventListener("click", addShoppingItem);
+inputField.addEventListener("keydown", function(event) {
+    if(event.key === "enter") {
+        addShoppingItem();
+    }
+})
