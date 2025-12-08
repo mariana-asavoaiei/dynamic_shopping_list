@@ -7,9 +7,14 @@ function addShoppingItem() {
     let listItemText = inputField.value;
     if (listItemText === "") return;
     // create a new li
+    // create a delete button for each new li
     let li = document.createElement("li");
+    let deleteBtn = document.createElement("button");
+    deleteBtn.textContent = "Delete";
     // set the text content of the li
     li.textContent = listItemText;
+    // append the delete button to the li
+    li.appendChild(deleteBtn);
     // append the new li element to the ol
     listContainer.appendChild(li);
     // clear and focus the input
@@ -17,10 +22,10 @@ function addShoppingItem() {
     inputField.focus();
 }
 
-// Attach event listeners to the Add item button and on pressing enter
+// Attach event listeners to the Add item button and when pressing enter
 addItem.addEventListener("click", addShoppingItem);
-inputField.addEventListener("keydown", function(event) {
-    if(event.key === "enter") {
+inputField.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
         addShoppingItem();
     }
 })
