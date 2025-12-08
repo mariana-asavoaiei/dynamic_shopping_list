@@ -1,0 +1,24 @@
+#inputContainer {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 300px;
+    overflow-y: auto;
+    background-color: rgb(227, 167, 238);
+    border: 5px plum solid;
+}
+
+#addButton {
+    width: 100px;
+    padding: 5px;
+    margin: 10px;
+    border-radius: 5px;
+    color:blueviolet;
+    border: 3px rgb(114, 39, 143) solid;
+}
+
+input {
+    height: 40px;
+    border-radius: 3px;
+    margin-top: 10px;
+}
